@@ -1,0 +1,6 @@
+@Bookswap_backend_HostAddress = http://localhost:5063
+
+GET {{Bookswap_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
